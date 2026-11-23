@@ -6,6 +6,8 @@
 本仓的示例全部随仓发布（`examples.*.json`），所以每个数都该能当场重算。
 
 只核对**可复算**的项（案例表的成本/正确率/每正确成本、胜率比、测试数）。
+第五案例表里「榜单每美元 Elo」那一列来自仓外抓取的对照数据，本仓不复算它，机检跳过该列
+（ROW 只取前四格）；README 里该列的数由仓外的对表脚本核对。
 不核对叙述性判断（"便宜但更错不算赢"这种），那是人写的，脚本没有资格改。
 
 `--selftest` 用注入样本证明三件事：① 数字漂移必须报；② 干净 README 必须放行；
@@ -86,13 +88,20 @@ def actual() -> dict:
         r["cost_per_correct"] for r in rows3.values()
     )
 
-    # 测试数（README 写「16 项」）
+    # 测试数（README 写「20 项」）
     collected = subprocess.run(
         [sys.executable, "-m", "pytest", "--collect-only", "-o", "addopts=", "-q"],
         cwd=ROOT, capture_output=True, text=True,
     ).stdout
     m = re.search(r"(\d+) tests? collected", collected)
     out["tests"] = int(m.group(1)) if m else -1
+
+    # 第五案例：外部 ai-club 价格表（随仓 examples，Elo 仅作演示代理）
+    club = _load("examples.ai-club-2026-11-23.json")
+    rows5 = {n: option_cost_per_correct(o) for n, o in club.items()}
+    shown5 = ["GLM 5.3 Flash (batch)", "GLM 5.3 Flash", "Gemma 4 26B A4B"]
+    out["case5"] = {n: rows5[n] for n in shown5}
+    out["case5_ratio"] = compare_options(list(club.values()))["ratio"]
 
     return out
 
@@ -130,10 +139,19 @@ def compare(text: str, got: dict) -> list[str]:
             real_acc = row["accuracy"]
             real_cpc = row["cost_per_correct"]
             hit = None
+            # 名字可能是另一个名字的前缀（GLM 5.3 Flash vs ... (batch)，
+            # base-awq-c16 vs -c16-flag1）：先找完全相等的格；
+            # 没有完全相等时退回**文档里最早出现**的包含格（案例表按文档顺序出现，
+            # 取最早那张表，才不会把后面案例表的同名行当成这一张）。
             for mrow in ROW.finditer(text):
-                if name in mrow.group(1):
+                if mrow.group(1).strip().strip("`") == name:
                     hit = mrow
                     break
+            if hit is None:
+                for mrow in ROW.finditer(text):
+                    if name in mrow.group(1):
+                        hit = mrow
+                        break
             if hit is None:
                 problems.append(f"{section}：表格里找不到 `{name}`")
                 continue
@@ -163,6 +181,7 @@ def compare(text: str, got: dict) -> list[str]:
     check_table("真实案例表", got["case1"], "case1", 6, 3, "每任务成本", "正确率", "每正确成本")
     check_table("确定性表", got["case2"], "case2", 6, 2, "每任务成本", "接受度", "每正确成本")
     check_table("第三案例表", got["case3"], "case3", 6, 4, "成本/任务", "正确率", "成本/正确")
+    check_table("第五案例表", got["case5"], "case5", 6, 6, "每任务成本", "accuracy", "每正确成本")
 
     # ---- 比值句：每个比值用专属匹配式，不用位置索引（位置会随文本增删漂移）----
     def ratio_check(pattern: re.Pattern, real: float, label: str,
@@ -195,6 +214,10 @@ def compare(text: str, got: dict) -> list[str]:
         re.compile(r"便宜 \*{0,2}(\d+\.\d+)×\*{0,2}"), got["case3_price_ratio"],
         "第三案例的「便宜 N×」",
     )
+    ratio_check(
+        re.compile(r"相差 (\d+\.\d+)×"), got["case5_ratio"],
+        "第五案例的「相差 N×」",
+    )
 
     return problems
 
@@ -220,11 +243,17 @@ def _selftest() -> int:
         },
         "case3_ratio": 6.46,
         "case3_price_ratio": 2.70,
-        "tests": 16,
+        "case5": {
+            "GLM 5.3 Flash (batch)": {"cost_per_task": 0.0000325, "accuracy": 0.919375, "cost_per_correct": 0.0000353501},
+            "GLM 5.3 Flash": {"cost_per_task": 0.00005, "accuracy": 0.919375, "cost_per_correct": 0.0000543848},
+            "Gemma 4 26B A4B": {"cost_per_task": 0.0001075, "accuracy": 0.89625, "cost_per_correct": 0.0001199442},
+        },
+        "case5_ratio": 628.20,
+        "tests": 20,
     }
 
     good = (
-        "## 测试\n\n```bash\npython3 -m pytest tests/ -q   # 16 项，含退出码 0/1/2/3 全语义\n```\n\n"
+        "## 测试\n\n```bash\npython3 -m pytest tests/ -q   # 20 项，含退出码 0/1/2/3 全语义\n```\n\n"
         "## 真实案例\n\n"
         "| 方案 | 每任务成本 | 正确率 | 每正确成本 |\n"
         "|---|---|---|---|\n"
@@ -244,17 +273,28 @@ def _selftest() -> int:
         "| base-awq-c16-flag0 | 0.049907 | 0.1250 | 0.399254 |\n"
         "| base-awq-c16-flag1 | 0.119270 | 0.1250 | 0.954158 |\n"
         "| lora-p1v2-c16-flag1 | 0.147809 | 1.0000 | 0.147809 |\n\n"
-        "最贵可判方案 / 胜方 = 6.46×，最贵那档反而便宜 **2.70×**\n"
+        "最贵可判方案 / 胜方 = 6.46×，最贵那档反而便宜 **2.70×**\n\n"
+        "## 第五案例\n\n"
+        "| 方案 | 每任务成本 | accuracy（代理） | 每正确成本 | 榜单每美元 Elo（它写） |\n"
+        "|---|---|---|---|---|\n"
+        "| GLM 5.3 Flash (batch) | 0.000032500 | 0.919375 | **0.0000353501** | 42886.3 |\n"
+        "| GLM 5.3 Flash | 0.000050000 | 0.919375 | 0.0000543848 | 29717.2 |\n"
+        "| Gemma 4 26B A4B | 0.000107500 | 0.896250 | 0.0001199442 | 13414.4 |\n\n"
+        "最贵与最便宜相差 628.20×\n"
     )
 
     cases: list[tuple[str, str, bool, str]] = []
     cases.append(("干净文本", good, False, "合规输入必须放行"))
-    cases.append(("测试数漂移", good.replace("16 项", "18 项"), True, "测试数漂移必须报"))
+    cases.append(("测试数漂移", good.replace("20 项", "18 项"), True, "测试数漂移必须报"))
     cases.append(("案例一成本漂移", good.replace("¥0.000238", "¥0.000239"), True, "成本格漂移必须报"))
     cases.append(("案例二接受度漂移", good.replace("| 0.95 |", "| 0.96 |"), True, "正确率格漂移必须报"))
     cases.append(("比值漂移", good.replace("贵 2.27×", "贵 2.50×"), True, "比值漂移必须报"))
     cases.append(("第三案例 cpc 漂移", good.replace("0.399254", "0.399255"), True, "每正确成本漂移必须报"))
 
+    # 第五案例的反证：把胜方的每正确成本改坏必须报（证明新表真的被机检）
+    cases.append(("第五案例 cpc 漂移",
+                  good.replace("| **0.0000353501** |", "| **0.0000353502** |"),
+                  True, "第五案例的每正确成本漂移必须报"))
     # 不许乱红之一：别的表格里的行（不是案例表的模型名）不许被当成案例行
     noisy = good.replace(
         "最贵可判方案 / 胜方 = 6.46×",
@@ -284,7 +324,7 @@ def _selftest() -> int:
     if real_problems:
         fails.append(f"真实 README 与实测不一致：{real_problems[:3]}")
     else:
-        print("  ✓ 真实 README：三个案例表与五个比值全部重算一致")
+        print("  ✓ 真实 README：四个案例表与六个比值全部重算一致")
 
     if fails:
         print(f"\n✗ selftest {len(fails)} 条不通过：")

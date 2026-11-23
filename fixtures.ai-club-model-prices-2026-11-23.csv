@@ -1,0 +1,301 @@
+模型,厂商,地区,类别,输入价 $/1M,输出价 $/1M,上下文,模态,Elo
+Qwen3.8 27B (batch),Alibaba,,—,$0.16,$2,262K,textimagevideo → text,"1,437"
+Qwen3.5 Plus 2026-02-15,Alibaba,,—,$0.26,$1.56,1M,textimagevideo → text,—
+Qwen3.8 Max (0902),Alibaba,,—,$2,$6,1M,textimagevideo → text,"1,485"
+Qwen3 VL 30B A3B Instruct,Alibaba,,—,$0.15,$0.6,262K,textimage → text,—
+Qwen3.8 Max (0902) (batch),Alibaba,,—,$1.15,$3.45,262K,textimagevideo → text,"1,485"
+Qwen3.7 Flash,Alibaba,,—,$0.03,$0.13,1M,textimagevideo → text,—
+Qwen3.6 Plus,Alibaba,,—,$0.32,$1.95,1M,textimagevideo → text,"1,436"
+Qwen3.8 2.4T A95B,Alibaba,,—,$2,$6,1.05M,text → text,—
+Qwen3 Next 80B A3B Instruct,Alibaba,,—,$0.1,$1.1,262K,text → text,—
+Qwen3 Coder Flash,Alibaba,,—,$0.2,$0.98,1M,text → text,—
+Qwen3.6 27B,Alibaba,,—,$0.32,$3.2,262K,textimagevideo → text,—
+Qwen3 VL 235B A22B Instruct,Alibaba,,—,$0.21,$1.9,262K,textimage → text,—
+Qwen3.8 27B,Alibaba,,—,$0.04,$1.5,1.02M,textimagevideo → text,"1,437"
+Qwen3.5-9B,Alibaba,,—,$0.17,$0.25,262K,textimagevideo → text,—
+Qwen3.5-35B-A3B,Alibaba,,—,$0.14,$1,262K,textimagevideo → text,—
+Qwen3.5-27B,Alibaba,,—,$0.26,$2.6,262K,textimagevideo → text,—
+Qwen3.5-122B-A10B,Alibaba,,—,$0.26,$2.08,262K,textimagevideo → text,—
+Qwen3.5-Flash,Alibaba,,—,$0.06,$0.26,1M,textimagevideo → text,—
+Qwen3.8 Flash,Alibaba,,—,$0.15,$0.47,1M,textimagevideo → text,—
+Qwen3 30B A3B Instruct 2507,Alibaba,,—,$0.1,$0.3,262K,text → text,—
+Qwen3 Coder Next,Alibaba,,—,$0.12,$0.8,262K,text → text,—
+Qwen3.8 Max Prime,Alibaba,,—,$4,$12,1M,textimagevideo → text,—
+Qwen3.7 Plus,Alibaba,,—,$0.32,$1.28,1M,textimage → text,"1,454"
+Qwen3.7 Plus (batch),Alibaba,,—,$0.23,$0.92,262K,textimage → text,"1,454"
+Qwen3 235B A22B Instruct 2507,Alibaba,,—,$0.14,$0.8,262K,text → text,—
+Qwen3.5 397B A17B,Alibaba,,—,$0.45,$3,262K,textimagevideo → text,"1,438"
+Qwen3 Coder 480B A35B,Alibaba,,—,$0.3,$1,262K,text → text,—
+Qwen3 235B A22B Thinking 2507,Alibaba,,—,$0.45,$3.5,128K,text → text,—
+Qwen3 Coder 30B A3B Instruct,Alibaba,,—,$0.07,$0.28,262K,text → text,—
+Qwen4 Max,Alibaba,,—,$1.42,$4.28,1M,textimagevideo → text,—
+Qwen3 VL 8B Instruct,Alibaba,,—,$0.25,$0.75,262K,imagetext → text,—
+Qwen3.8 Omni Flash,Alibaba,,—,$0.15,$0.47,1M,textimageaudiovideo → text,—
+Qwen3.7 Max,Alibaba,,—,$1.48,$4.42,1M,text → text,—
+Qwen3.5 Plus 2026-04-20,Alibaba,,—,$0.3,$1.8,1M,textimagevideo → text,—
+Qwen3.6 Flash,Alibaba,,—,$0.19,$1.12,1M,textimagevideo → text,—
+Qwen3.6 35B A3B,Alibaba,,—,$0.1,$0.9,262K,textimagevideo → text,—
+Nova 2 Lite,Amazon,,—,$0.3,$2.5,1M,textimagevideofile → text,—
+Nova Premier 1.0,Amazon,,—,$2.5,$12.5,1M,textimage → text,—
+Claude Sonnet 5,Anthropic,,—,$2,$10,1M,textimagefile → text,"1,442"
+Claude Sonnet 4.6 (batch),Anthropic,,—,$1.5,$7.5,1M,textimagefile → text,"1,458"
+Claude Fable 5,Anthropic,,—,$10,$50,1M,textimagefile → text,"1,492"
+Claude Fable 5 (batch),Anthropic,,—,$5,$25,1M,textimagefile → text,"1,492"
+Claude Opus 4.6 (batch),Anthropic,,—,$2.5,$12.5,1M,textimagefile → text,"1,501"
+Claude Opus 4.6,Anthropic,,—,$5,$25,1M,textimagefile → text,"1,501"
+Claude Opus 5.5,Anthropic,,—,$4,$20,1M,textimagefile → text,"1,513"
+Claude Sonnet 5 (batch),Anthropic,,—,$1,$5,1M,textimagefile → text,"1,442"
+Claude Opus 5.5 (batch),Anthropic,,—,$2,$10,1M,textimagefile → text,"1,513"
+Claude Fable 5.1 (batch),Anthropic,,—,$5,$25,1M,textimagefile → text,"1,512"
+Claude Opus 4.8,Anthropic,,—,$5,$25,1M,textimagefile → text,"1,462"
+Claude Opus 4.8 (batch),Anthropic,,—,$2.5,$12.5,1M,textimagefile → text,"1,462"
+Claude Opus 4.7,Anthropic,,—,$5,$25,1M,textimagefile → text,"1,490"
+Claude Sonnet 4.6,Anthropic,,—,$3,$15,1M,textimagefile → text,"1,458"
+Claude Opus 4.7 (batch),Anthropic,,—,$2.5,$12.5,1M,textimagefile → text,"1,490"
+Claude Opus 5 (batch),Anthropic,,—,$2.5,$12.5,1M,textimagefile → text,"1,506"
+Claude Opus 5,Anthropic,,—,$5,$25,1M,textimagefile → text,"1,506"
+Claude Fable 5.1,Anthropic,,—,$10,$50,1M,textimagefile → text,"1,512"
+Claude Opus 4.1 (batch),Anthropic,,—,$7.5,$37.5,200K,imagetextfile → text,—
+Claude Sonnet 4.5,Anthropic,,—,$3,$15,1M,textimagefile → text,"1,439"
+Claude Sonnet 4.5 (batch),Anthropic,,—,$1.5,$7.5,1M,textimagefile → text,"1,439"
+Claude Haiku 5.5,Anthropic,,—,$0.1,$0.5,1M,textimagefile → text,—
+Claude Opus 4.1,Anthropic,,—,$15,$75,200K,imagetextfile → text,—
+Claude Haiku 5.5 (batch),Anthropic,,—,$0.05,$0.25,1M,textimagefile → text,—
+Claude Haiku 4.5 (batch),Anthropic,,—,$0.5,$2.5,200K,textimagefile → text,—
+Claude Fable 5.2 (batch),Anthropic,,—,$4,$20,1M,textimagefile → text,"1,478"
+Claude Haiku 4.5,Anthropic,,—,$1,$5,200K,textimagefile → text,—
+Claude Sonnet 5.5 (batch),Anthropic,,—,$1,$5,1M,textimagefile → text,"1,470"
+Claude Opus 4.5,Anthropic,,—,$5,$25,200K,fileimagetext → text,"1,451"
+Claude Opus 4.5 (batch),Anthropic,,—,$2.5,$12.5,200K,fileimagetext → text,"1,451"
+Claude Sonnet 5.5,Anthropic,,—,$2,$10,1M,textimagefile → text,"1,470"
+Claude Fable 5.2,Anthropic,,—,$8,$40,1M,textimagefile → text,"1,478"
+ERNIE-Light-DT-1.0,Baidu,,—,$1.13,$3.94,1.02M,text → text,—
+UI-TARS 7B,Bytedance,,—,$0.1,$0.2,128K,imagetext → text,—
+Command A,Cohere,,—,$2.5,$10,256K,text → text,—
+DeepSeek V4 Flash 0731,DeepSeek,,—,$0.04,$0.3,1.05M,text → text,—
+DeepSeek V4 Flash 0731 (batch),DeepSeek,,—,$0.05,$0.14,1.05M,text → text,—
+DeepSeek V3.2,DeepSeek,,—,$0.26,$0.38,163K,text → text,—
+DeepSeek V4 Pro 0813,DeepSeek,,—,$1.32,$3.96,1.05M,text → text,—
+DeepSeek V4 Pro 0423,DeepSeek,,—,$0.9,$1.5,1.05M,text → text,—
+DeepSeek V3.1,DeepSeek,,—,$0.25,$0.95,163K,text → text,—
+DeepSeek V3.1 Terminus,DeepSeek,,—,$0.27,$1,163K,text → text,—
+DeepSeek V3.2 Exp,DeepSeek,,—,$0.27,$0.41,163K,text → text,—
+DeepSeek V4.1 Flash 1017,DeepSeek,,—,$0.15,$0.6,1.05M,textimage → text,—
+DeepSeek V4.1 Flash 1017 (batch),DeepSeek,,—,$0.04,$0.15,1.05M,textimage → text,—
+DeepSeek V4 Flash Vision Exp,DeepSeek,,—,$0.22,$0.65,1.05M,textimage → text,—
+DeepSeek V4 Flash 0423,DeepSeek,,—,$0.09,$0.18,1.05M,text → text,—
+DeepSeek V4.1 Flash,DeepSeek,,—,$0.05,$0.2,1.05M,textimage → text,—
+DeepSeek V4.1 Flash (batch),DeepSeek,,—,$0.05,$0.15,1.05M,textimage → text,—
+Gemini 3.5 Flash (batch),Google,,—,$0.75,$4.5,1.05M,textimagevideofileaudio → text,"1,483"
+Gemini 3.1 Pro Preview Custom Tools,Google,,—,$2,$12,1.05M,textaudioimagevideofile → text,—
+Gemini 3.6 Flash (batch),Google,,—,$0.38,$1.88,1.05M,textimagevideofileaudio → text,"1,480"
+Gemini 3.5 Flash Lite,Google,,—,$0.3,$2.5,1.05M,textimagevideofileaudio → text,"1,435"
+Gemini 3.5 Flash Lite (batch),Google,,—,$0.15,$1.25,1.05M,textimagevideofileaudio → text,"1,435"
+Nano Banana 2.1,Google,,—,$1.5,$7.5,65K,imagetext → imagetext,—
+Nano Banana (Gemini 2.5 Flash Image),Google,,—,$0.3,$2.5,32K,imagetext → imagetext,—
+Nano Banana Pro (Gemini 3 Pro Image Preview),Google,,—,$2,$12,65K,imagetext → imagetext,—
+Gemini 4 Carbon (batch),Google,,—,$1,$5,1.05M,audiofileimagetextvideo → text,"1,539"
+Gemini 4 Carbon,Google,,—,$2,$10,1.05M,audiofileimagetextvideo → text,"1,539"
+Gemini 3.1 Flash Lite (batch),Google,,—,$0.12,$0.75,1.05M,textimagevideofileaudio → text,—
+Gemini 3.1 Flash Lite,Google,,—,$0.25,$1.5,1.05M,textimagevideofileaudio → text,—
+Gemini 3.6 Flash,Google,,—,$0.75,$3.75,1.05M,textimagevideofileaudio → text,"1,480"
+Gemini 3.5 Flash,Google,,—,$1.5,$9,1.05M,textimagevideofileaudio → text,"1,483"
+Gemini 3 Flash Preview,Google,,—,$0.5,$3,1.05M,textimagefileaudiovideo → text,—
+Gemini 4 Hydrogen (batch),Google,,—,$0.75,$3.75,1.05M,audiofileimagetextvideo → text,"1,502"
+Gemini 4 Hydrogen,Google,,—,$1.5,$7.5,1.05M,audiofileimagetextvideo → text,"1,502"
+Gemini 3 Flash Preview (batch),Google,,—,$0.25,$1.5,1.05M,textimagefileaudiovideo → text,—
+Gemini 2.5 Flash Lite,Google,,—,$0.1,$0.4,1.05M,textimagefileaudiovideo → text,—
+Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),Google,,—,$0.25,$1.5,65K,imagetext → imagetext,—
+Nano Banana 2 (Gemini 3.1 Flash Image),Google,,—,$0.5,$3,131K,imagetext → imagetext,—
+Nano Banana Pro (Gemini 3 Pro Image),Google,,—,$2,$12,131K,imagetext → imagetext,—
+Gemini 2.5 Flash,Google,,—,$0.3,$2.5,1.05M,fileimagetextaudiovideo → text,—
+Gemini 2.5 Pro,Google,,—,$1.25,$10,1.05M,textimagefileaudiovideo → text,"1,458"
+Gemini 4 Neon (batch),Google,,—,$1.5,$7.5,1.05M,audiofileimagetextvideo → text,"1,524"
+Gemini 4 Neon,Google,,—,$3,$15,1.05M,audiofileimagetextvideo → text,"1,524"
+Gemini Omni 1.1 Flash,Google,,—,$1.5,$9,131K,textimagevideo → textvideo,—
+Gemini Omni 1.2 Flash,Google,,—,$1.5,$9,131K,textimagevideo → textvideo,—
+Gemini 4 Argon,Google,,—,$2,$10,1.05M,audiofileimagetextvideo → text,"1,528"
+Gemini 4 Argon (batch),Google,,—,$1,$5,1.05M,audiofileimagetextvideo → text,"1,528"
+Gemini 3.8 Flash (batch),Google,,—,$0.38,$1.88,1.05M,textimagevideofileaudio → text,"1,500"
+Nano Banana 2 (Gemini 3.1 Flash Image Preview),Google,,—,$0.5,$3,65K,imagetext → imagetext,—
+Gemini 3.1 Flash Lite Preview,Google,,—,$0.25,$1.5,1.05M,textimagevideofileaudio → text,—
+Gemma 4 26B A4B,Google,,—,$0.07,$0.22,262K,imagetextvideo → text,"1,434"
+Gemini 3.8 Flash,Google,,—,$0.82,$4.12,1.05M,textimagevideofileaudio → text,"1,500"
+Gemma 4 31B,Google,,—,$0.2,$0.4,262K,imagetextvideo → text,"1,442"
+Gemini 3.1 Pro Preview (batch),Google,,—,$1,$6,1.05M,audiofileimagetextvideo → text,"1,480"
+Gemini 3.7 Flash,Google,,—,$0.75,$3.75,1.05M,textimagevideofileaudio → text,"1,489"
+Gemini 3.1 Pro Preview,Google,,—,$2,$12,1.05M,audiofileimagetextvideo → text,"1,480"
+Gemini 3.7 Flash (batch),Google,,—,$0.38,$1.88,1.05M,textimagevideofileaudio → text,"1,489"
+Granite 4.2 8B,IBM,,—,$0.06,$0.15,131K,text → text,—
+LFM2.5-24B-A2B,Liquid AI,,—,$0.05,$0.7,128K,text → text,—
+LFM3-1.7B,Liquid AI,,—,$0.08,$0.2,262K,text → text,—
+Muse Wonder,Meta,,—,$4,$20,1.05M,textimagevideofileaudio → text,"1,503"
+Muse Spark 1.3 Contributor,Meta,,—,$0.1,$0.2,1.05M,textimagevideofile → text,—
+Muse Spark 1.3,Meta,,—,$1.25,$4.25,1.05M,textimagevideofile → text,"1,494"
+Muse Glimmer 30B,Meta,,—,$0.35,$1.5,131K,textimage → text,—
+Muse Spark 1.1,Meta,,—,$1.25,$4.25,1.05M,textimagevideofile → text,"1,479"
+Muse Ember,Meta,,—,$0.1,$0.5,1.05M,textimagevideofileaudio → text,—
+Muse Glimmer 30B (batch),Meta,,—,$0.24,$0.96,131K,textimage → text,—
+Muse Spark 1.2 Contributor,Meta,,—,$0.1,$0.2,1.05M,textimagevideofile → text,—
+Muse Spark Open,Meta,,—,$1.25,$4.25,1.05M,textimagevideofileaudio → text,—
+Muse Spark 1.2,Meta,,—,$1.25,$4.25,1.05M,textimagevideofile → text,"1,484"
+MiniMax M2.7,MiniMax,,—,$0.6,$1.8,196K,text → text,—
+MiniMax M2.5,MiniMax,,—,$0.27,$0.95,198K,text → text,—
+MiniMax M3,MiniMax,,—,$0.3,$1.2,1.05M,textimagevideo → text,—
+MiniMax M3 (batch),MiniMax,,—,$0.22,$0.88,524K,textimagevideo → text,—
+MiniMax M3.1 Flash,MiniMax,,—,$0.08,$0.3,1.05M,textimagevideo → text,—
+Ministral 3 3B 2512,Mistral,,—,$0.1,$0.1,131K,textimage → text,—
+Mistral Medium 3.5 (batch),Mistral,,—,$0.75,$3.75,262K,textimagefile → text,—
+Mistral Medium 3.5,Mistral,,—,$1.5,$7.5,262K,textimagefile → text,—
+Mistral Large 4,Mistral,,—,$0.7,$2.1,1.05M,textimage → text,—
+Mistral Small 4,Mistral,,—,$0.15,$0.6,262K,textimage → text,—
+Codestral 2508,Mistral,,—,$0.3,$0.9,256K,textfile → text,—
+Voxtral Small 24B 2507,Mistral,,—,$0.1,$0.3,32K,textaudiofile → text,—
+Mistral Large 3 2512,Mistral,,—,$0.5,$1.5,262K,textimagefile → text,—
+Ministral 3 8B 2512,Mistral,,—,$0.15,$0.15,262K,textimage → text,—
+Mistral Small 3.2 24B,Mistral,,—,$0.08,$0.2,256K,imagetext → text,—
+Pixtral Large 2502,Mistral,,—,$2,$6,128K,textimage → text,—
+Ministral 3 14B 2512,Mistral,,—,$0.2,$0.2,262K,textimage → text,—
+Devstral 2 2512,Mistral,,—,$0.4,$2,262K,textfile → text,—
+Mistral Medium 3.1,Mistral,,—,$0.44,$2.2,131K,textimagefile → text,—
+Kimi K2 0905,Moonshot AI,,—,$0.6,$2.5,262K,text → text,—
+Kimi K3,Moonshot AI,,—,$0.19,$16,1.05M,textimagevideo → text,"1,475"
+Kimi K3.1 Pro,Moonshot AI,,—,$0.24,$8.4,1.05M,textimagevideo → text,"1,458"
+Kimi K3.1 Pro (batch),Moonshot AI,,—,$0.37,$5.58,1.05M,textimagevideo → text,"1,458"
+Kimi K3 (batch),Moonshot AI,,—,$2.28,$11.4,1.05M,textimagevideo → text,"1,475"
+Kimi K2.6,Moonshot AI,,—,$0.65,$3.41,262K,textimage → text,"1,455"
+Kimi K2 Thinking,Moonshot AI,,—,$0.6,$2.5,262K,text → text,—
+Kimi K2 0711,Moonshot AI,,—,$0.57,$2.3,131K,text → text,—
+Kimi K2.7 Code,Moonshot AI,,—,$0.6,$3,262K,textimage → text,—
+Kimi K2.5,Moonshot AI,,—,$0.5,$2.5,262K,textimage → text,"1,445"
+Nemotron 3.5 Super VL,NVIDIA,,—,$0.15,$0.47,1.05M,textimagevideo → text,—
+Nemotron 3 Super,NVIDIA,,—,$0.08,$0.4,262K,text → text,—
+Nemotron 3.5 Lightning,NVIDIA,,—,$0.07,$0.2,1.05M,text → text,—
+Nemotron 3 Nano 30B A3B,NVIDIA,,—,$0.06,$0.24,262K,text → text,—
+Nemotron 3.5 Content Safety,NVIDIA,,—,$0.2,$0.2,131K,textimage → text,—
+Nemotron 3 Ultra,NVIDIA,,—,$0.5,$2.2,262K,text → text,—
+GPT-6 Luna,OpenAI,,—,$0.1,$0.5,1.05M,fileimagetext → text,—
+GPT-6.2 Sol Pro (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-5.1-Codex-Mini,OpenAI,,—,$0.25,$2,400K,imagetext → text,—
+GPT-5.1-Codex,OpenAI,,—,$1.25,$10,400K,textimage → text,—
+GPT-5.1 (batch),OpenAI,,—,$0.62,$5,400K,imagetextfile → text,"1,443"
+GPT-5.1,OpenAI,,—,$1.25,$10,400K,imagetextfile → text,"1,443"
+GPT-6 Luna Pro,OpenAI,,—,$0.1,$0.5,1.05M,fileimagetext → text,—
+GPT-6 Luna Pro (batch),OpenAI,,—,$0.05,$0.25,1.05M,fileimagetext → text,—
+GPT-6.2 Sol Pro,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-6.2 Astra (batch),OpenAI,,—,$4,$20,1.05M,fileimagetext → text,—
+GPT-6.2 Astra,OpenAI,,—,$8,$40,1.05M,fileimagetext → text,—
+GPT-6.2 Astra Pro (batch),OpenAI,,—,$4,$20,1.05M,fileimagetext → text,—
+GPT-6.1 Sol (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,"1,447"
+GPT-5.1-Codex-Max,OpenAI,,—,$1.25,$10,400K,textimage → text,—
+GPT-6.2 Astra Pro,OpenAI,,—,$8,$40,1.05M,fileimagetext → text,—
+GPT-5.2 (batch),OpenAI,,—,$0.88,$7,400K,fileimagetext → text,—
+GPT-5.2,OpenAI,,—,$1.75,$14,400K,fileimagetext → text,—
+GPT-5.2 Pro (batch),OpenAI,,—,$10.5,$84,400K,imagetextfile → text,—
+GPT-5.2 Pro,OpenAI,,—,$21,$168,400K,imagetextfile → text,—
+GPT-5.2 Chat,OpenAI,,—,$1.75,$14,128K,fileimagetext → text,"1,438"
+o3 Pro,OpenAI,,—,$20,$80,200K,textfileimage → text,—
+GPT-6 Luna (batch),OpenAI,,—,$0.05,$0.25,1.05M,fileimagetext → text,—
+GPT-6 Sol Pro,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-5 Pro (batch),OpenAI,,—,$7.5,$60,400K,imagetextfile → text,—
+GPT-5,OpenAI,,—,$1.25,$10,400K,textimagefile → text,—
+GPT-5 (batch),OpenAI,,—,$0.62,$5,400K,textimagefile → text,—
+GPT-5 Mini,OpenAI,,—,$0.25,$2,400K,textimagefile → text,—
+GPT-6.1 Terra Pro (batch),OpenAI,,—,$0.5,$2.5,1.05M,fileimagetext → text,—
+GPT-6.1 Terra,OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-5 Mini (batch),OpenAI,,—,$0.12,$1,400K,textimagefile → text,—
+GPT-6.1 Terra (batch),OpenAI,,—,$0.5,$2.5,1.05M,fileimagetext → text,—
+GPT-5 Nano,OpenAI,,—,$0.05,$0.4,400K,textimagefile → text,—
+GPT-5 Nano (batch),OpenAI,,—,$0.02,$0.2,400K,textimagefile → text,—
+gpt-oss-120b,OpenAI,,—,$0.09,$0.36,131K,text → text,—
+gpt-oss-120b (batch),OpenAI,,—,$0.03,$0.14,131K,text → text,—
+GPT-6.1 Terra Pro,OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-5 Pro,OpenAI,,—,$15,$120,400K,imagetextfile → text,—
+gpt-oss-20b,OpenAI,,—,$0.08,$0.3,131K,text → text,—
+GPT-5 Image,OpenAI,,—,$10,$10,400K,imagetextfile → imagetext,—
+gpt-oss-20b (batch),OpenAI,,—,$0.02,$0.11,131K,text → text,—
+GPT-6.1 Sol Pro,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-6.2 Sol (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-6.1 Sol Pro (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-6.1 Sol,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,"1,447"
+GPT-5 Image Mini,OpenAI,,—,$2.5,$2,400K,fileimagetext → imagetext,—
+gpt-oss-safeguard-20b,OpenAI,,—,$0.08,$0.3,131K,text → text,—
+GPT-6.2 Sol,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-5.4 Image 2,OpenAI,,—,$8,$15,272K,imagetextfile → imagetext,—
+GPT-5.6 Sol Pro (batch),OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-5.4 (batch),OpenAI,,—,$1.25,$7.5,1.05M,textimagefile → text,"1,469"
+GPT-5.4,OpenAI,,—,$2.5,$15,1.05M,textimagefile → text,"1,469"
+GPT-5.4 Pro (batch),OpenAI,,—,$15,$90,1.05M,textimagefile → text,—
+GPT-5.4 Pro,OpenAI,,—,$30,$180,1.05M,textimagefile → text,—
+GPT-5.6 Sol Pro,OpenAI,,—,$4,$20,1.05M,fileimagetext → text,—
+GPT-5.6 Terra (batch),OpenAI,,—,$1,$6,1.05M,fileimagetext → text,"1,449"
+GPT-5.4 Mini (batch),OpenAI,,—,$0.38,$2.25,400K,fileimagetext → text,—
+GPT-5.4 Mini,OpenAI,,—,$0.75,$4.5,400K,fileimagetext → text,—
+GPT-5.4 Nano (batch),OpenAI,,—,$0.1,$0.62,400K,fileimagetext → text,—
+GPT-5.4 Nano,OpenAI,,—,$0.2,$1.25,400K,fileimagetext → text,—
+GPT-5.6 Terra,OpenAI,,—,$2,$12,1.05M,fileimagetext → text,"1,449"
+GPT-5.2-Codex,OpenAI,,—,$1.75,$14,400K,textimage → text,—
+GPT-5.6 Luna Pro,OpenAI,,—,$0.2,$1.2,1.05M,fileimagetext → text,—
+GPT-5.6 Luna Pro (batch),OpenAI,,—,$0.1,$0.6,1.05M,fileimagetext → text,—
+GPT-5.5 (batch),OpenAI,,—,$2.5,$15,1.05M,fileimagetext → text,"1,471"
+GPT-5.5,OpenAI,,—,$5,$30,1.05M,fileimagetext → text,"1,471"
+GPT-5.5 Pro (batch),OpenAI,,—,$15,$90,1.05M,fileimagetext → text,—
+GPT-5.5 Pro,OpenAI,,—,$30,$180,1.05M,fileimagetext → text,—
+GPT-5.6 Luna,OpenAI,,—,$0.2,$1.2,1.05M,fileimagetext → text,"1,431"
+GPT-5.6 Luna (batch),OpenAI,,—,$0.1,$0.6,1.05M,fileimagetext → text,"1,431"
+GPT-5.6 Terra Pro,OpenAI,,—,$2,$12,1.05M,fileimagetext → text,—
+GPT-5.6 Terra Pro (batch),OpenAI,,—,$1,$6,1.05M,fileimagetext → text,—
+GPT Chat Latest,OpenAI,,—,$5,$30,400K,textimagefile → text,—
+GPT-5.3-Codex,OpenAI,,—,$1.75,$14,400K,textimagefile → text,—
+GPT-6 Astra,OpenAI,,—,$10,$50,1.05M,fileimagetext → text,"1,441"
+GPT-6 Sol (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT-6 Astra (batch),OpenAI,,—,$5,$25,1.05M,fileimagetext → text,"1,441"
+GPT-6 Astra Pro,OpenAI,,—,$10,$50,1.05M,fileimagetext → text,—
+GPT-6 Astra Pro (batch),OpenAI,,—,$5,$25,1.05M,fileimagetext → text,—
+GPT-6 Sol,OpenAI,,—,$2,$10,1.05M,fileimagetext → text,—
+GPT-6 Sol Pro (batch),OpenAI,,—,$1,$5,1.05M,fileimagetext → text,—
+GPT Audio,OpenAI,,—,$2.5,$10,128K,textaudio → textaudio,—
+GPT-5.6 Sol (batch),OpenAI,,—,$2,$10,1.05M,fileimagetext → text,"1,457"
+GPT-5.6 Sol,OpenAI,,—,$4,$20,1.05M,fileimagetext → text,"1,457"
+GPT Audio Mini,OpenAI,,—,$0.6,$2.4,128K,textaudio → textaudio,—
+Sonar Pro Search,Perplexity,,—,$3,$15,200K,textimage → text,—
+Step 5 Preview,StepFun,,—,$1,$2.7,1M,textimagevideo → text,"1,444"
+Step 3.7 Flash,StepFun,,—,$0.2,$1.15,262K,textimagevideo → text,—
+Hy-MT2-30B-A3B,Tencent,,—,$0.07,$0.3,8K,text → text,—
+Hy4 flash,Tencent,,—,$0.04,$0.14,1.05M,textimage → text,—
+Hy3,Tencent,,—,$0.14,$0.58,262K,text → text,"1,439"
+Hy4,Tencent,,—,$0.42,$1.25,1.05M,textimage → text,—
+Hy-MT2-7B,Tencent,,—,$0.07,$0.3,8K,text → text,—
+Hy-MT2-1.8B,Tencent,,—,$0.04,$0.18,8K,text → text,—
+Hy4 preview,Tencent,,—,$0.75,$2.25,1.05M,text → text,—
+Solar Pro 4,Upstage,,—,$0.15,$0.6,524K,text → text,—
+Solar Mini 4,Upstage,,—,$0.05,$0.2,524K,text → text,—
+Grok 4.20,xAI,,—,$1.25,$2.5,2M,textimagefile → text,—
+Grok 4.6,xAI,,—,$2,$6,500K,textimagefile → text,"1,430"
+Grok 4.7,xAI,,—,$2,$6,500K,textimagefile → text,—
+Grok 4.7 (batch),xAI,,—,$1.6,$4.8,500K,textimagefile → text,—
+Grok 4.20 Multi-Agent,xAI,,—,$1.25,$2.5,2M,textimagefile → text,—
+Grok 4.5,xAI,,—,$2,$6,500K,textimagefile → text,"1,448"
+Grok 4.3 (batch),xAI,,—,$1,$2,1M,textimagefile → text,—
+Grok 4.3,xAI,,—,$1.25,$2.5,1M,textimagefile → text,—
+Grok 4.6 (batch),xAI,,—,$1.6,$4.8,500K,textimagefile → text,"1,430"
+GLM 5.2,Zhipu AI,,—,$0.62,$2.42,1.05M,text → text,"1,469"
+GLM 4.5 Air,Zhipu AI,,—,$0.13,$0.85,131K,text → text,—
+GLM 4.5,Zhipu AI,,—,$0.6,$2.2,131K,text → text,"1,430"
+GLM 4.7,Zhipu AI,,—,$0.6,$2.2,204K,text → text,"1,435"
+GLM 5.2 (batch),Zhipu AI,,—,$0.32,$0.99,1.05M,text → text,"1,469"
+GLM 5.3 FlashX Legal,Zhipu AI,,—,$0.37,$1.25,1.05M,textimagevideo → text,—
+GLM 4.5V,Zhipu AI,,—,$0.6,$1.8,65K,textimage → text,—
+GLM 5.1,Zhipu AI,,—,$1.4,$4.4,204K,text → text,"1,463"
+GLM 5V Turbo,Zhipu AI,,—,$1.2,$4,202K,imagetextvideo → text,—
+GLM 4.6,Zhipu AI,,—,$0.5,$2,204K,text → text,"1,440"
+GLM 5 Turbo,Zhipu AI,,—,$1.2,$4,202K,text → text,—
+GLM 5.3 (batch),Zhipu AI,,—,$0.28,$1.25,1.05M,text → text,"1,475"
+GLM 5.3,Zhipu AI,,—,$0.07,$1.4,1.05M,text → text,"1,475"
+GLM 5.3 Flash (batch),Zhipu AI,,—,$0.02,$0.07,1.05M,textimagevideo → text,"1,471"
+GLM 5.3 Flash,Zhipu AI,,—,$0.04,$0.08,1.05M,textimagevideo → text,"1,471"
+GLM 5.3 Prime,Zhipu AI,,—,$1.68,$5.28,1M,text → text,—
+GLM 5.3 FlashX,Zhipu AI,,—,$0.37,$1.25,1.05M,textimagevideo → text,—
+GLM 4.6V,Zhipu AI,,—,$0.3,$0.9,131K,imagetextvideo → text,—
+GLM 5,Zhipu AI,,—,$1,$3.2,204K,text → text,"1,446"
+GLM 4.7 Flash,Zhipu AI,,—,$0.06,$0.4,200K,text → text,—

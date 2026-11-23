@@ -156,6 +156,42 @@ python3 -m costpercorrect.cli examples.lora-determinism-2026-11-19.json
 PYTHONPATH=src python3 -m costpercorrect.cli examples.dpo-vs-sft-2026-11-20.json
 ```
 
+## 第五个案例：拿外部「性价比榜」当对照，先看它自己的数对不对（2026-11-23）
+
+ai-club.cn 有一个公开性价比榜（每美元 Elo = Elo ÷ 加权单价，加权单价 = 输入价×0.75 + 输出价×0.25）。
+把它的 300 行价格表转成本仓输入（`examples.ai-club-2026-11-23.json`，token 取同一个 3:1，
+accuracy 取 `Elo/1600` —— **这是演示代理，不是任务正确率**），得到的每正确成本可以和它的榜对表：
+
+| 方案 | 每任务成本 | accuracy（代理） | 每正确成本 | 榜单每美元 Elo（它写） |
+|---|---|---|---|---|
+| GLM 5.3 Flash (batch) | 0.000032500 | 0.919375 | **0.0000353501** | 42886.3 |
+| GLM 5.3 Flash | 0.000050000 | 0.919375 | 0.0000543848 | 29717.2 |
+| Gemma 4 26B A4B | 0.000107500 | 0.896250 | 0.0001199442 | 13414.4 |
+
+（最后一列来自仓外的对照表，本仓机检只核对前三列的可复算数字。）
+
+```bash
+python3 -m costpercorrect.cli examples.ai-club-2026-11-23.json
+# winner: GLM 5.3 Flash (batch)  (最贵与最便宜相差 628.20×)
+```
+
+三条读法：
+
+1. **两榜数学上等价**：`cost-per-task = w/1000`、`cost-per-correct = 1.6·w/Elo`，
+   而它的每美元 Elo = `Elo/w`，所以 `cost-per-correct × 每美元Elo ≡ 1.6`。100 个模型里 97 个排序一致，
+   3 个差 1–2 位（Qwen3.6 Plus、Gemini 3.7 Flash (batch)、Gemini 3.6 Flash (batch)）——
+   差的正是它四舍五入的那几格。等价性说明它的「每美元 Elo」是本工具在 Elo 代理下的特例，
+   不说明 Elo 是正确率；一旦换成真实正确率，两榜就会分叉。
+2. **它的表自己算错了**：榜首按公示公式应为 45261.5（1471 / 0.0325），页面写 42886.3，
+   相对误差 5.54%；根因是先把加权单价 0.0325 四舍五入到 0.03 再除。100 行里 2 行误差 >1%，
+   全在最低价档——**便宜的方案恰恰被舍入放大误差**，这是「单价低就该更便宜」的直觉最容易骗人的地方。
+3. **它的 accuracy 栏是本仓外的东西**：ai-club 没有正确率，只有 Elo。上面这张表的 accuracy 是
+   `Elo/1600` 的演示代理，用来把两个口径对到同一把尺上；拿它当模型能力结论就是张冠李戴。
+
+这一案例的外部数据不在本仓（`model-value.csv` 100 行由本报告外的抓取脚本生成），
+本仓只随仓发布 `examples.ai-club-2026-11-23.json` 这份输入，读者能重算本仓这张表；
+那份输入怎么来的、以及它与外部榜单的差异，见 `RUN-REPORT-cost-per-correct.md`（作者工作区，未随仓发布）。
+
 ## 正确率从哪来
 
 本工具不测正确率，只消费它。正确率应来自你对同一任务集的实测（两个方案用同一份任务、同一判分脚本），把评测集与判分口径写进你的选型报告——本工具的输出里不带正确率来源时，结论只值一半。
@@ -163,7 +199,9 @@ PYTHONPATH=src python3 -m costpercorrect.cli examples.dpo-vs-sft-2026-11-20.json
 ## 测试
 
 ```bash
-python3 -m pytest tests/ -q   # 16 项，含退出码 0/1/2/3 全语义与 --version
+python3 -m pytest tests/ -q   # 20 项，含退出码 0/1/2/3 全语义与 --version
+python3 scripts/check_readme.py            # 核对 README 全部案例表与比值
+python3 scripts/check_readme.py --selftest # 6 条必红 + 4 条必绿
 ```
 
 ## 定位

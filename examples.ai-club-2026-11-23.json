@@ -1,0 +1,802 @@
+[
+ {
+  "name": "Qwen3.8 27B (batch)",
+  "price_in_per_1m": 0.16,
+  "price_out_per_1m": 2.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.898125
+ },
+ {
+  "name": "Qwen3.8 Max (0902)",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 6.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.928125
+ },
+ {
+  "name": "Qwen3.8 Max (0902) (batch)",
+  "price_in_per_1m": 1.15,
+  "price_out_per_1m": 3.45,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.928125
+ },
+ {
+  "name": "Qwen3.6 Plus",
+  "price_in_per_1m": 0.32,
+  "price_out_per_1m": 1.95,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.8975
+ },
+ {
+  "name": "Qwen3.8 27B",
+  "price_in_per_1m": 0.04,
+  "price_out_per_1m": 1.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.898125
+ },
+ {
+  "name": "Qwen3.7 Plus",
+  "price_in_per_1m": 0.32,
+  "price_out_per_1m": 1.28,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90875
+ },
+ {
+  "name": "Qwen3.7 Plus (batch)",
+  "price_in_per_1m": 0.23,
+  "price_out_per_1m": 0.92,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90875
+ },
+ {
+  "name": "Qwen3.5 397B A17B",
+  "price_in_per_1m": 0.45,
+  "price_out_per_1m": 3.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89875
+ },
+ {
+  "name": "Claude Sonnet 5",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90125
+ },
+ {
+  "name": "Claude Sonnet 4.6 (batch)",
+  "price_in_per_1m": 1.5,
+  "price_out_per_1m": 7.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91125
+ },
+ {
+  "name": "Claude Fable 5",
+  "price_in_per_1m": 10.0,
+  "price_out_per_1m": 50.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9325
+ },
+ {
+  "name": "Claude Fable 5 (batch)",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9325
+ },
+ {
+  "name": "Claude Opus 4.6 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 12.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.938125
+ },
+ {
+  "name": "Claude Opus 4.6",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.938125
+ },
+ {
+  "name": "Claude Opus 5.5",
+  "price_in_per_1m": 4.0,
+  "price_out_per_1m": 20.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.945625
+ },
+ {
+  "name": "Claude Sonnet 5 (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90125
+ },
+ {
+  "name": "Claude Opus 5.5 (batch)",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.945625
+ },
+ {
+  "name": "Claude Fable 5.1 (batch)",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.945
+ },
+ {
+  "name": "Claude Opus 4.8",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91375
+ },
+ {
+  "name": "Claude Opus 4.8 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 12.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91375
+ },
+ {
+  "name": "Claude Opus 4.7",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.93125
+ },
+ {
+  "name": "Claude Sonnet 4.6",
+  "price_in_per_1m": 3.0,
+  "price_out_per_1m": 15.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91125
+ },
+ {
+  "name": "Claude Opus 4.7 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 12.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.93125
+ },
+ {
+  "name": "Claude Opus 5 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 12.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.94125
+ },
+ {
+  "name": "Claude Opus 5",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.94125
+ },
+ {
+  "name": "Claude Fable 5.1",
+  "price_in_per_1m": 10.0,
+  "price_out_per_1m": 50.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.945
+ },
+ {
+  "name": "Claude Sonnet 4.5",
+  "price_in_per_1m": 3.0,
+  "price_out_per_1m": 15.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.899375
+ },
+ {
+  "name": "Claude Sonnet 4.5 (batch)",
+  "price_in_per_1m": 1.5,
+  "price_out_per_1m": 7.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.899375
+ },
+ {
+  "name": "Claude Fable 5.2 (batch)",
+  "price_in_per_1m": 4.0,
+  "price_out_per_1m": 20.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.92375
+ },
+ {
+  "name": "Claude Sonnet 5.5 (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91875
+ },
+ {
+  "name": "Claude Opus 4.5",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.906875
+ },
+ {
+  "name": "Claude Opus 4.5 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 12.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.906875
+ },
+ {
+  "name": "Claude Sonnet 5.5",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91875
+ },
+ {
+  "name": "Claude Fable 5.2",
+  "price_in_per_1m": 8.0,
+  "price_out_per_1m": 40.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.92375
+ },
+ {
+  "name": "Gemini 3.5 Flash (batch)",
+  "price_in_per_1m": 0.75,
+  "price_out_per_1m": 4.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.926875
+ },
+ {
+  "name": "Gemini 3.6 Flash (batch)",
+  "price_in_per_1m": 0.38,
+  "price_out_per_1m": 1.88,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.925
+ },
+ {
+  "name": "Gemini 3.5 Flash Lite",
+  "price_in_per_1m": 0.3,
+  "price_out_per_1m": 2.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.896875
+ },
+ {
+  "name": "Gemini 3.5 Flash Lite (batch)",
+  "price_in_per_1m": 0.15,
+  "price_out_per_1m": 1.25,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.896875
+ },
+ {
+  "name": "Gemini 4 Carbon (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.961875
+ },
+ {
+  "name": "Gemini 4 Carbon",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.961875
+ },
+ {
+  "name": "Gemini 3.6 Flash",
+  "price_in_per_1m": 0.75,
+  "price_out_per_1m": 3.75,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.925
+ },
+ {
+  "name": "Gemini 3.5 Flash",
+  "price_in_per_1m": 1.5,
+  "price_out_per_1m": 9.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.926875
+ },
+ {
+  "name": "Gemini 4 Hydrogen (batch)",
+  "price_in_per_1m": 0.75,
+  "price_out_per_1m": 3.75,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.93875
+ },
+ {
+  "name": "Gemini 4 Hydrogen",
+  "price_in_per_1m": 1.5,
+  "price_out_per_1m": 7.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.93875
+ },
+ {
+  "name": "Gemini 2.5 Pro",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91125
+ },
+ {
+  "name": "Gemini 4 Neon (batch)",
+  "price_in_per_1m": 1.5,
+  "price_out_per_1m": 7.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9525
+ },
+ {
+  "name": "Gemini 4 Neon",
+  "price_in_per_1m": 3.0,
+  "price_out_per_1m": 15.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9525
+ },
+ {
+  "name": "Gemini 4 Argon",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.955
+ },
+ {
+  "name": "Gemini 4 Argon (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.955
+ },
+ {
+  "name": "Gemini 3.8 Flash (batch)",
+  "price_in_per_1m": 0.38,
+  "price_out_per_1m": 1.88,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9375
+ },
+ {
+  "name": "Gemma 4 26B A4B",
+  "price_in_per_1m": 0.07,
+  "price_out_per_1m": 0.22,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89625
+ },
+ {
+  "name": "Gemini 3.8 Flash",
+  "price_in_per_1m": 0.82,
+  "price_out_per_1m": 4.12,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9375
+ },
+ {
+  "name": "Gemma 4 31B",
+  "price_in_per_1m": 0.2,
+  "price_out_per_1m": 0.4,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90125
+ },
+ {
+  "name": "Gemini 3.1 Pro Preview (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 6.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.925
+ },
+ {
+  "name": "Gemini 3.7 Flash",
+  "price_in_per_1m": 0.75,
+  "price_out_per_1m": 3.75,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.930625
+ },
+ {
+  "name": "Gemini 3.1 Pro Preview",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 12.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.925
+ },
+ {
+  "name": "Gemini 3.7 Flash (batch)",
+  "price_in_per_1m": 0.38,
+  "price_out_per_1m": 1.88,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.930625
+ },
+ {
+  "name": "Muse Wonder",
+  "price_in_per_1m": 4.0,
+  "price_out_per_1m": 20.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.939375
+ },
+ {
+  "name": "Muse Spark 1.3",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 4.25,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.93375
+ },
+ {
+  "name": "Muse Spark 1.1",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 4.25,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.924375
+ },
+ {
+  "name": "Muse Spark 1.2",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 4.25,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9275
+ },
+ {
+  "name": "Kimi K3",
+  "price_in_per_1m": 0.19,
+  "price_out_per_1m": 16.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.921875
+ },
+ {
+  "name": "Kimi K3.1 Pro",
+  "price_in_per_1m": 0.24,
+  "price_out_per_1m": 8.4,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91125
+ },
+ {
+  "name": "Kimi K3.1 Pro (batch)",
+  "price_in_per_1m": 0.37,
+  "price_out_per_1m": 5.58,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.91125
+ },
+ {
+  "name": "Kimi K3 (batch)",
+  "price_in_per_1m": 2.28,
+  "price_out_per_1m": 11.4,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.921875
+ },
+ {
+  "name": "Kimi K2.6",
+  "price_in_per_1m": 0.65,
+  "price_out_per_1m": 3.41,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.909375
+ },
+ {
+  "name": "Kimi K2.5",
+  "price_in_per_1m": 0.5,
+  "price_out_per_1m": 2.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.903125
+ },
+ {
+  "name": "GPT-5.1 (batch)",
+  "price_in_per_1m": 0.62,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.901875
+ },
+ {
+  "name": "GPT-5.1",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.901875
+ },
+ {
+  "name": "GPT-6.1 Sol (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 5.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.904375
+ },
+ {
+  "name": "GPT-5.2 Chat",
+  "price_in_per_1m": 1.75,
+  "price_out_per_1m": 14.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89875
+ },
+ {
+  "name": "GPT-6.1 Sol",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.904375
+ },
+ {
+  "name": "GPT-5.4 (batch)",
+  "price_in_per_1m": 1.25,
+  "price_out_per_1m": 7.5,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.918125
+ },
+ {
+  "name": "GPT-5.4",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 15.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.918125
+ },
+ {
+  "name": "GPT-5.6 Terra (batch)",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 6.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.905625
+ },
+ {
+  "name": "GPT-5.6 Terra",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 12.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.905625
+ },
+ {
+  "name": "GPT-5.5 (batch)",
+  "price_in_per_1m": 2.5,
+  "price_out_per_1m": 15.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.919375
+ },
+ {
+  "name": "GPT-5.5",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 30.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.919375
+ },
+ {
+  "name": "GPT-5.6 Luna",
+  "price_in_per_1m": 0.2,
+  "price_out_per_1m": 1.2,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.894375
+ },
+ {
+  "name": "GPT-5.6 Luna (batch)",
+  "price_in_per_1m": 0.1,
+  "price_out_per_1m": 0.6,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.894375
+ },
+ {
+  "name": "GPT-6 Astra",
+  "price_in_per_1m": 10.0,
+  "price_out_per_1m": 50.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.900625
+ },
+ {
+  "name": "GPT-6 Astra (batch)",
+  "price_in_per_1m": 5.0,
+  "price_out_per_1m": 25.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.900625
+ },
+ {
+  "name": "GPT-5.6 Sol (batch)",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 10.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.910625
+ },
+ {
+  "name": "GPT-5.6 Sol",
+  "price_in_per_1m": 4.0,
+  "price_out_per_1m": 20.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.910625
+ },
+ {
+  "name": "Step 5 Preview",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 2.7,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9025
+ },
+ {
+  "name": "Hy3",
+  "price_in_per_1m": 0.14,
+  "price_out_per_1m": 0.58,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.899375
+ },
+ {
+  "name": "Grok 4.6",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 6.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89375
+ },
+ {
+  "name": "Grok 4.5",
+  "price_in_per_1m": 2.0,
+  "price_out_per_1m": 6.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.905
+ },
+ {
+  "name": "Grok 4.6 (batch)",
+  "price_in_per_1m": 1.6,
+  "price_out_per_1m": 4.8,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89375
+ },
+ {
+  "name": "GLM 5.2",
+  "price_in_per_1m": 0.62,
+  "price_out_per_1m": 2.42,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.918125
+ },
+ {
+  "name": "GLM 4.5",
+  "price_in_per_1m": 0.6,
+  "price_out_per_1m": 2.2,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.89375
+ },
+ {
+  "name": "GLM 4.7",
+  "price_in_per_1m": 0.6,
+  "price_out_per_1m": 2.2,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.896875
+ },
+ {
+  "name": "GLM 5.2 (batch)",
+  "price_in_per_1m": 0.32,
+  "price_out_per_1m": 0.99,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.918125
+ },
+ {
+  "name": "GLM 5.1",
+  "price_in_per_1m": 1.4,
+  "price_out_per_1m": 4.4,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.914375
+ },
+ {
+  "name": "GLM 4.6",
+  "price_in_per_1m": 0.5,
+  "price_out_per_1m": 2.0,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.9
+ },
+ {
+  "name": "GLM 5.3 (batch)",
+  "price_in_per_1m": 0.28,
+  "price_out_per_1m": 1.25,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.921875
+ },
+ {
+  "name": "GLM 5.3",
+  "price_in_per_1m": 0.07,
+  "price_out_per_1m": 1.4,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.921875
+ },
+ {
+  "name": "GLM 5.3 Flash (batch)",
+  "price_in_per_1m": 0.02,
+  "price_out_per_1m": 0.07,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.919375
+ },
+ {
+  "name": "GLM 5.3 Flash",
+  "price_in_per_1m": 0.04,
+  "price_out_per_1m": 0.08,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.919375
+ },
+ {
+  "name": "GLM 5",
+  "price_in_per_1m": 1.0,
+  "price_out_per_1m": 3.2,
+  "tokens_in": 750.0,
+  "tokens_out": 250.0,
+  "accuracy": 0.90375
+ }
+]
