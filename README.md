@@ -215,3 +215,6 @@ python3 scripts/check_readme.py --selftest # 6 条必红 + 4 条必绿
 
 MIT，见 [LICENSE](LICENSE)。
 
+## 更多
+
+这只是其中一件。其余项目（含每个数字的落盘来源与复现命令）在 [AI Agent 求职作品集](https://wanxiangapp.xyz/portfolio/) 里。
