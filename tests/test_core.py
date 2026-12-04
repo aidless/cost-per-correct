@@ -170,3 +170,17 @@ class TestNonFiniteAndNegativeInputs:
         # chain 形态一直拒绝 bool；单体型曾把它转成 1.0 放行。
         with pytest.raises(ValueError, match="必须是数值"):
             option_cost_per_correct({**self._base(), "accuracy": True})
+
+
+def test_verdict_basis_enum():
+    """verdict_basis 是封闭三值：computed / accuracy_zero / None。"""
+    from costpercorrect.core import (
+        VERDICT_ACCURACY_ZERO, VERDICT_COMPUTED, option_cost_per_correct,
+    )
+    computed = option_cost_per_correct({"name": "a", "price_in_per_1m": 0, "price_out_per_1m": 0,
+                                        "tokens_in": 0, "tokens_out": 0, "accuracy": 1.0})
+    zero = option_cost_per_correct({"name": "b", "price_in_per_1m": 1, "price_out_per_1m": 1,
+                                    "tokens_in": 1, "tokens_out": 1, "accuracy": 0})
+    assert computed["verdict_basis"] == VERDICT_COMPUTED
+    assert zero["verdict_basis"] == VERDICT_ACCURACY_ZERO
+    assert {computed["verdict_basis"], zero["verdict_basis"]} == {"computed", "accuracy_zero"}

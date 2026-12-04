@@ -14,6 +14,11 @@ from typing import Any
 # 正确率合法区间：(0, 1]；0 合法但触发 unavailable；>1 或 <0 是配置错误
 _ACC_MIN, _ACC_MAX = 0.0, 1.0
 
+# verdict_basis 的全部取值（None = 未计算；对外 JSON 里是 null）。
+# computed: 成本/正确率由本次输入算出；accuracy_zero: 正确率为 0，成本无定义被排除。
+VERDICT_COMPUTED = "computed"
+VERDICT_ACCURACY_ZERO = "accuracy_zero"
+
 
 def _validate_accuracy(name: str, accuracy: float) -> None:
     """正确率越界直接抛配置错误，绝不静默截断（截断会造出假数字）。"""
@@ -64,6 +69,7 @@ def option_cost_per_correct(opt: dict[str, Any]) -> dict[str, Any]:
     - 单体：直接给 price_in_per_1m / price_out_per_1m / tokens_in / tokens_out / accuracy
     - 复合链：给 steps=[每步同上字段]，链正确率乘性衰减、成本累加
     返回：cost_per_task / accuracy / cost_per_correct（None=unavailable）/ verdict_basis
+    verdict_basis ∈ {"computed", "accuracy_zero", null}（见 VERDICT_* 常量）。
     """
     name = opt.get("name", "<unnamed>")
     if "steps" in opt:
@@ -90,10 +96,10 @@ def option_cost_per_correct(opt: dict[str, Any]) -> dict[str, Any]:
     if accuracy == 0.0:
         # 正确率为 0：cost-per-correct 数学上无定义，记 unavailable 并排除出胜负，
         # 不折成「无穷贵」——证据缺失 ≠ 最差方案（与预测审计五值判决同一纪律）
-        result["verdict_basis"] = "accuracy_zero"
+        result["verdict_basis"] = VERDICT_ACCURACY_ZERO
     else:
         result["cost_per_correct"] = cost_per_task / accuracy
-        result["verdict_basis"] = "computed"
+        result["verdict_basis"] = VERDICT_COMPUTED
     return result
 
 

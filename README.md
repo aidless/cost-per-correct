@@ -22,6 +22,8 @@
 
 正确率越界（<0 或 >1）、缺字段、负成本、方案名重复 → 配置错误，绝不静默截断。
 
+`verdict_basis` 是封闭三值：`computed`（成本按输入算出）、`accuracy_zero`（正确率为 0，成本无定义、已被排除）、`null`（未计算，如只做单方案比较时）。枚举在 `core.py` 的 `VERDICT_*` 常量和测试 `test_verdict_basis_enum` 里对齐。
+
 ## 用法
 
 ```bash
