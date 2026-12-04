@@ -8,6 +8,7 @@
 """
 from __future__ import annotations
 
+import math
 from typing import Any
 
 # 正确率合法区间：(0, 1]；0 合法但触发 unavailable；>1 或 <0 是配置错误
@@ -18,6 +19,10 @@ def _validate_accuracy(name: str, accuracy: float) -> None:
     """正确率越界直接抛配置错误，绝不静默截断（截断会造出假数字）。"""
     if not isinstance(accuracy, (int, float)) or isinstance(accuracy, bool):
         raise ValueError(f"{name}: accuracy 必须是数值，收到 {accuracy!r}")
+    # NaN 与区间比较恒为 False，会一路算成 cost_per_correct=nan 并标 computed
+    # （2026-12-04 五问第 3 条实测），必须显式挡掉非有限值。
+    if not math.isfinite(accuracy):
+        raise ValueError(f"{name}: accuracy 必须有限，收到 {accuracy!r}")
     if accuracy < _ACC_MIN or accuracy > _ACC_MAX:
         raise ValueError(f"{name}: accuracy 越界 {accuracy}，合法区间 [0, 1]")
 
@@ -40,6 +45,11 @@ def _step_cost(step: dict[str, Any]) -> float:
     for key in ("price_in_per_1m", "price_out_per_1m", "tokens_in", "tokens_out"):
         if key not in step:
             raise ValueError(f"步骤缺字段 {key}: {step!r}")
+    # 负 token 数能靠另一项为正把总成本拉回正区（实测 tokens_in=-5 通过），
+    # 但「用了 -5 个 token」没有意义，必须按字段挡。
+    for key in ("tokens_in", "tokens_out"):
+        if step[key] < 0:
+            raise ValueError(f"步骤 {key} 不能为负: {step!r}")
     cost = (step["tokens_in"] / 1_000_000 * step["price_in_per_1m"]
             + step["tokens_out"] / 1_000_000 * step["price_out_per_1m"])
     if cost < 0:
@@ -67,8 +77,8 @@ def option_cost_per_correct(opt: dict[str, Any]) -> dict[str, Any]:
             if key not in opt:
                 raise ValueError(f"{name}: 缺字段 {key}")
         cost_per_task = _step_cost(opt)
+        _validate_accuracy(name, opt["accuracy"])  # 先验类型/范围，再转 float
         accuracy = float(opt["accuracy"])
-        _validate_accuracy(name, accuracy)
 
     result: dict[str, Any] = {
         "name": name,

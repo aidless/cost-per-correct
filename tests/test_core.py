@@ -141,3 +141,32 @@ class Test方案对比:
         assert rep["winner"] == "ok"
         assert rep["options"]["dead"]["cost_per_correct"] is None
         assert rep["options"]["dead"]["excluded_reason"] == "accuracy_zero"
+
+
+class TestNonFiniteAndNegativeInputs:
+    """2026-12-04 五问第 3 条实测出的三条输入边界。"""
+
+    def _base(self):
+        return {"name": "b", "price_in_per_1m": 1.0, "price_out_per_1m": 2.0,
+                "tokens_in": 1_000_000, "tokens_out": 1_000_000, "accuracy": 1.0}
+
+    def test_nan_accuracy_rejected(self):
+        for bad in (float("nan"),):
+            with pytest.raises(ValueError, match="必须有限"):
+                option_cost_per_correct({**self._base(), "accuracy": bad})
+
+    def test_inf_accuracy_rejected(self):
+        with pytest.raises(ValueError, match="越界|必须有限"):
+            option_cost_per_correct({**self._base(), "accuracy": float("inf")})
+
+    def test_negative_tokens_rejected_even_if_total_cost_positive(self):
+        # 实测：tokens_in=-5 曾能靠 tokens_out 把总成本拉回正区而通过。
+        with pytest.raises(ValueError, match="tokens_in 不能为负"):
+            option_cost_per_correct({**self._base(), "tokens_in": -5})
+        with pytest.raises(ValueError, match="tokens_out 不能为负"):
+            option_cost_per_correct({**self._base(), "tokens_out": -5})
+
+    def test_bool_accuracy_rejected_in_single_form(self):
+        # chain 形态一直拒绝 bool；单体型曾把它转成 1.0 放行。
+        with pytest.raises(ValueError, match="必须是数值"):
+            option_cost_per_correct({**self._base(), "accuracy": True})
