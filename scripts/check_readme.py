@@ -31,7 +31,7 @@ SRC = ROOT / "src"
 
 # 三个案例表的行：| 方案名... | 成本 | 正确率 | 每正确成本 |
 # 表格行：| 方案（含说明） | 成本 | 正确率 | 每正确成本 |
-ROW = re.compile(r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \|", re.M)
+ROW = re.compile(r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \|", re.MULTILINE)
 TESTCOUNT = re.compile(r"(\d+) 项[，,]")
 
 # 三个案例：模型名 → (成本, 正确率, 每正确成本)
@@ -48,7 +48,7 @@ def _load(name: str) -> dict:
 
 def _import_core():
     sys.path.insert(0, str(SRC))
-    from costpercorrect.core import option_cost_per_correct, compare_options
+    from costpercorrect.core import compare_options, option_cost_per_correct
 
     return option_cost_per_correct, compare_options
 

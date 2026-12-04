@@ -12,8 +12,8 @@ import argparse
 import json
 import sys
 
-from .core import compare_options
 from . import __version__
+from .core import compare_options
 
 
 def _fmt(x: float | None, digits: int = 6) -> str:

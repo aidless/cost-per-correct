@@ -1,11 +1,12 @@
 # cost-per-correct 核心计算测试：先写测试（RED），再写实现（GREEN）
 # 精确值逐字复制纪律：断言里的数字来自测试用例本身的设计值，禁止近似
 import math
+
 import pytest
 from costpercorrect.core import (
-    option_cost_per_correct,
     chain_accuracy,
     compare_options,
+    option_cost_per_correct,
 )
 
 
