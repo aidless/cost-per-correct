@@ -91,7 +91,7 @@ def actual() -> dict:
     # 测试数（README 写「20 项」）
     collected = subprocess.run(
         [sys.executable, "-m", "pytest", "--collect-only", "-o", "addopts=", "-q"],
-        cwd=ROOT, capture_output=True, text=True,
+        cwd=ROOT, capture_output=True, text=True, check=False,
     ).stdout
     m = re.search(r"(\d+) tests? collected", collected)
     out["tests"] = int(m.group(1)) if m else -1

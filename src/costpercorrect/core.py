@@ -23,7 +23,7 @@ VERDICT_ACCURACY_ZERO = "accuracy_zero"
 def _validate_accuracy(name: str, accuracy: float) -> None:
     """正确率越界直接抛配置错误，绝不静默截断（截断会造出假数字）。"""
     if not isinstance(accuracy, (int, float)) or isinstance(accuracy, bool):
-        raise ValueError(f"{name}: accuracy 必须是数值，收到 {accuracy!r}")
+        raise TypeError(f"{name}: accuracy 必须是数值，收到 {accuracy!r}")
     # NaN 与区间比较恒为 False，会一路算成 cost_per_correct=nan 并标 computed
     # （2026-12-04 五问第 3 条实测），必须显式挡掉非有限值。
     if not math.isfinite(accuracy):
