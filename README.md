@@ -202,7 +202,7 @@ python3 -m costpercorrect.cli examples.ai-club-2026-11-23.json
 
 ```bash
 python3 -m pytest tests/ -q   # 25 项，含退出码 0/1/2/3 全语义与 --version
-# <!-- claim:tests=25 -->
+# <!-- claim:tests=26 -->
 python3 scripts/check_readme.py            # 核对 README 全部案例表与比值
 python3 scripts/check_readme.py --selftest # 6 条必红 + 4 条必绿
 ```
