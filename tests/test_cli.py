@@ -63,3 +63,11 @@ def test版本标志_与包版本一致(capsys):
         main(["--version"])
     assert exc.value.code == 0
     assert capsys.readouterr().out.strip() == f"cost-per-correct {__version__}"
+
+
+def test_表格输出带排除原因(tmp_path, capsys):
+    """排除行的备注列必须写原因；变异成 `and ""` 会让备注恒空。"""
+    p, _, _ = _write_fixtures(tmp_path)
+    assert main([str(p), "--min-accuracy", "0.9"]) == 1
+    out = capsys.readouterr().out
+    assert "accuracy_below_floor" in out, out
